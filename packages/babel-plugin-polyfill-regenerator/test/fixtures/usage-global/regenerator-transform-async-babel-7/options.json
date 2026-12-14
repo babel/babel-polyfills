@@ -1,0 +1,22 @@
+{
+  "BABEL_8_BREAKING": false,
+  "externalHelpers": false,
+  "plugins": [
+    [
+      "@@/polyfill-regenerator",
+      {
+        "method": "usage-global"
+      }
+    ],
+    [
+      "@@/polyfill-corejs3",
+      {
+        "method": "usage-global"
+      }
+    ],
+    "@babel/plugin-transform-regenerator"
+  ],
+  "targets": {
+    "ie": "5"
+  }
+}

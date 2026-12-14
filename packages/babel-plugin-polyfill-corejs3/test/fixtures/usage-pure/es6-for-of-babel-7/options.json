@@ -1,0 +1,16 @@
+{
+  "BABEL_8_BREAKING": false,
+  "externalHelpers": false,
+  "plugins": [
+    [
+      "@@/polyfill-corejs3",
+      {
+        "method": "usage-pure"
+      }
+    ],
+    "@babel/plugin-transform-for-of"
+  ],
+  "targets": {
+    "ie": "5"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "BABEL_8_BREAKING": false,
+  "externalHelpers": false,
+  "validateLogs": true,
+  "plugins": [
+    [
+      "@@/polyfill-es-shims",
+      {
+        "method": "usage-pure",
+        "missingDependencies": {
+          "log": "per-file",
+          "all": true
+        }
+      }
+    ],
+    "@babel/plugin-transform-for-of"
+  ],
+  "targets": {
+    "ie": "5"
+  }
+}
