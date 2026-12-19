@@ -5194,9 +5194,9 @@ __metadata:
     "@babel/plugin-transform-modules-commonjs": "npm:^8.0.0"
     "@babel/plugin-transform-runtime": "npm:^8.0.0"
     "@babel/plugin-transform-spread": "npm:^8.0.0"
-    core-js: "npm:^3.51.0"
-    core-js-compat: "npm:^3.51.0"
-    core-js-pure: "npm:^3.51.0"
+    core-js: "npm:^3.52.0"
+    core-js-compat: "npm:^3.52.0"
+    core-js-pure: "npm:^3.52.0"
   peerDependencies:
     "@babel/core": ^7.4.0 || ^8.0.0
   languageName: unknown
@@ -5365,12 +5365,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"baseline-browser-mapping@npm:^2.11.29":
-  version: 2.11.29
-  resolution: "baseline-browser-mapping@npm:2.11.29"
+"baseline-browser-mapping@npm:^2.11.37":
+  version: 2.11.45
+  resolution: "baseline-browser-mapping@npm:2.11.45"
   bin:
     baseline-browser-mapping: dist/cli.cjs
-  checksum: 10/a31be48fe4e652ca6a6eaa74258734f5b561fd839fb714784974b51f5f81eacac909a902dcfa2847c88855dfe36ddb8656c9d2b786bec5269f81e39fc51eff83
+  checksum: 10/6b6a62594b63bebf04c8f1a4cbef56c262b1d11eea903ea349f1d8c99d3b762c136bf13a5b6c7ee952244e6875d04e7c868af9c8da03ebb3534067d904e11f4c
   languageName: node
   linkType: hard
 
@@ -5486,18 +5486,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"browserslist@npm:^4.24.0, browserslist@npm:^4.28.1, browserslist@npm:^4.29.3":
-  version: 4.29.4
-  resolution: "browserslist@npm:4.29.4"
+"browserslist@npm:^4.24.0, browserslist@npm:^4.28.1, browserslist@npm:^4.29.6":
+  version: 4.29.6
+  resolution: "browserslist@npm:4.29.6"
   dependencies:
-    baseline-browser-mapping: "npm:^2.11.29"
-    caniuse-lite: "npm:^1.0.30001816"
-    electron-to-chromium: "npm:^1.5.459"
-    node-releases: "npm:^2.0.59"
-    update-browserslist-db: "npm:^1.3.4"
+    baseline-browser-mapping: "npm:^2.11.37"
+    caniuse-lite: "npm:^1.0.30001826"
+    electron-to-chromium: "npm:^1.5.486"
+    node-releases: "npm:^2.0.64"
+    update-browserslist-db: "npm:^1.4.0"
   bin:
     browserslist: cli.js
-  checksum: 10/464cf2ecd1783c17f5c2195b58f4a0732922157e2262ceb1c4fcfaab8d39cb5f044296b4cfe54cfa08e7a0beb2ace2c2001a0d055a4b2c254063a30670401e39
+  checksum: 10/4c3e198b6dc6a3660f6e92dbe6db9391d7d8d768a88c7c0520c7598421fdcb197afdb61b6e9e440ad155c5985b0937808aaa95b9a7a3486bc46b65edba0e9848
   languageName: node
   linkType: hard
 
@@ -5719,10 +5719,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"caniuse-lite@npm:^1.0.30001816":
-  version: 1.0.30001816
-  resolution: "caniuse-lite@npm:1.0.30001816"
-  checksum: 10/2cc4d6682b4a8d9f4bb401ce42c85aa49d449d1c2b582654826442d216da17e25df0cb283bfdf2b0d5e90f3d6622a69546575666747794225ab38dd7ee63772c
+"caniuse-lite@npm:^1.0.30001826":
+  version: 1.0.30001835
+  resolution: "caniuse-lite@npm:1.0.30001835"
+  checksum: 10/ed977261c5fb5b214544656f2eed853858912b3cbbe34bae65e39ea451f9e87593a4de8b2ae146331de80e04f385e08ad8b0bc306872b766b93e978b23de8d83
   languageName: node
   linkType: hard
 
@@ -6317,26 +6317,26 @@ __metadata:
   languageName: node
   linkType: hard
 
-"core-js-compat@npm:^3.48.0, core-js-compat@npm:^3.51.0":
-  version: 3.51.0
-  resolution: "core-js-compat@npm:3.51.0"
+"core-js-compat@npm:^3.48.0, core-js-compat@npm:^3.52.0":
+  version: 3.52.0
+  resolution: "core-js-compat@npm:3.52.0"
   dependencies:
-    browserslist: "npm:^4.29.3"
-  checksum: 10/ca670129b996022db664f3df56ab44584033d6c86ccc22c1abbb049f9257a5de1f83b2a7783dd17cb15d7633b0fa74606a58d36b5cad24be68f99b2d24b5af70
+    browserslist: "npm:^4.29.6"
+  checksum: 10/100a57f8a973c1fd6e243f3cbb7afed38f640cb4c1f1cef00ffecf39d29282963d7453dad22786870573e9b3bb0c06f4c79fbd839936d68fe0aacb354a14dc01
   languageName: node
   linkType: hard
 
-"core-js-pure@npm:^3.51.0":
-  version: 3.51.0
-  resolution: "core-js-pure@npm:3.51.0"
-  checksum: 10/d71941be75d9dc905ac9b5dc27ee59e7167b30b24c5f534485cec11ce1fbaabd0d3b288a4214433a6eff123a35b7b17e310bad70061d62aa0cba57a9c57ac7a7
+"core-js-pure@npm:^3.52.0":
+  version: 3.52.0
+  resolution: "core-js-pure@npm:3.52.0"
+  checksum: 10/bfee41d0f9a30e9d7bf29357544260c6a31669898cd99be65326d27ce3a257cedb65f7577bac72f94b5da709ebbd3577a24cd9e370d8177f6344657f6556dcd0
   languageName: node
   linkType: hard
 
-"core-js@npm:^3.51.0":
-  version: 3.51.0
-  resolution: "core-js@npm:3.51.0"
-  checksum: 10/e2de0817bd27b8456e97f28d7752e96a519be9e776afd797d8404883f9ee7d274312ffbfdd883ae8f5fad32ab78267f2a05d17a7650bd3233feb093bbc249562
+"core-js@npm:^3.52.0":
+  version: 3.52.0
+  resolution: "core-js@npm:3.52.0"
+  checksum: 10/b9d592bc088efaf375cfa43fb37054ff9f9b0d19ff119298a403ac003f28f71c0795508bc2e0563db2b03430a5cf5980516bf3493683c389b74e55ac5ba42a66
   languageName: node
   linkType: hard
 
@@ -6806,10 +6806,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"electron-to-chromium@npm:^1.5.278, electron-to-chromium@npm:^1.5.459":
-  version: 1.5.459
-  resolution: "electron-to-chromium@npm:1.5.459"
-  checksum: 10/3a66593d190445b640f33750ff8b30c9046705385885587b65ed5f2070a80c1f4b347ed86f30acb27e742a164e99c5af10146594554bd029aeb13c1af7f064dd
+"electron-to-chromium@npm:^1.5.278, electron-to-chromium@npm:^1.5.486":
+  version: 1.5.513
+  resolution: "electron-to-chromium@npm:1.5.513"
+  checksum: 10/764e7fbb8aaf508b180e235c93b3586a21bc3392d341af73298028d53127763a0ff6d1db085d538654bfd12ea6dcf7c54290955e11b7f1afb44dc94142b9e898
   languageName: node
   linkType: hard
 
@@ -11514,10 +11514,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-releases@npm:^2.0.59":
-  version: 2.0.59
-  resolution: "node-releases@npm:2.0.59"
-  checksum: 10/6fa9be9a5cff4e5f40d5d1b9a4bd2793b8081b2ae628941442dac890b7939675108559083ff6747a3cbadebc322ad8cf819c86f5cb9f69e2b1f04e96f0bd702a
+"node-releases@npm:^2.0.64":
+  version: 2.0.70
+  resolution: "node-releases@npm:2.0.70"
+  checksum: 10/222bd2eb0b1b32d36e463f4a601b66f1b24280ec7af6edd8075eaf55e9814966e2775da02acee5654b4729cbe20b8639770b59dad66f3589d192ba0b7b1fcd9b
   languageName: node
   linkType: hard
 
@@ -15013,9 +15013,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"update-browserslist-db@npm:^1.3.4":
-  version: 1.3.4
-  resolution: "update-browserslist-db@npm:1.3.4"
+"update-browserslist-db@npm:^1.4.0":
+  version: 1.4.0
+  resolution: "update-browserslist-db@npm:1.4.0"
   dependencies:
     escalade: "npm:^3.2.0"
     picocolors: "npm:^1.1.1"
@@ -15023,7 +15023,7 @@ __metadata:
     browserslist: ">= 4.21.0"
   bin:
     update-browserslist-db: cli.js
-  checksum: 10/b572dffa5e87f5b31e2934fa72d91f537dc219fec97ee9d13d744ed2ded8d540118d3cd8fb10236b984106b27ac8a074a32d606ebe18b55b0377aad8854a7a86
+  checksum: 10/518f8436a4be3b25c5f2881a70399b9b7315544209ca8af3bf8eaa6d82efc82381249a7bde158c27025a96757e8263244adace3d5dfca619e6c9e29389ffa696
   languageName: node
   linkType: hard
 

@@ -1,4 +1,5 @@
 import "core-js/modules/es.symbol.js";
+import "core-js/modules/es.array.iterator.js";
 import "core-js/modules/es.json.to-string-tag.js";
 import "core-js/modules/es.math.to-string-tag.js";
 import "core-js/modules/es.object.assign.js";
@@ -39,6 +40,7 @@ import "core-js/modules/es.reflect.own-keys.js";
 import "core-js/modules/es.reflect.prevent-extensions.js";
 import "core-js/modules/es.reflect.set.js";
 import "core-js/modules/es.reflect.set-prototype-of.js";
+import "core-js/modules/es.string.iterator.js";
 import "core-js/modules/esnext.reflect.define-metadata.js";
 import "core-js/modules/esnext.reflect.delete-metadata.js";
 import "core-js/modules/esnext.reflect.get-metadata.js";

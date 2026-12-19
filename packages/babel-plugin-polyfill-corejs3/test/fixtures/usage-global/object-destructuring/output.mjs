@@ -3,6 +3,7 @@ import "core-js/modules/es.array.for-each.js";
 import "core-js/modules/es.array.from.js";
 import "core-js/modules/es.array.iterator.js";
 import "core-js/modules/es.array.of.js";
+import "core-js/modules/es.array.species.js";
 import "core-js/modules/es.date.to-string.js";
 import "core-js/modules/es.function.bind.js";
 import "core-js/modules/es.object.entries.js";

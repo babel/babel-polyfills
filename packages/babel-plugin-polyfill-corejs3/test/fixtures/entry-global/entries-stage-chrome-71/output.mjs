@@ -79,3 +79,5 @@ import "core-js/modules/esnext.weak-set.add-all.js";
 import "core-js/modules/esnext.weak-set.delete-all.js";
 import "core-js/modules/esnext.weak-set.from.js";
 import "core-js/modules/esnext.weak-set.of.js";
+import "core-js/modules/web.url.js";
+import "core-js/modules/web.url-search-params.js";

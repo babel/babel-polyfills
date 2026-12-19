@@ -1,4 +1,6 @@
+import "core-js/modules/es.object.freeze.js";
 import "core-js/modules/es.object.from-entries.js";
+import "core-js/modules/es.object.is-frozen.js";
 import "core-js/modules/esnext.reflect.define-metadata.js";
 import "core-js/modules/esnext.reflect.delete-metadata.js";
 import "core-js/modules/esnext.reflect.get-metadata.js";
