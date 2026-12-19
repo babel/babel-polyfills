@@ -50,6 +50,7 @@ const ErrorDependencies = ["es.error.cause", "es.error.to-string"];
 
 const SuppressedErrorDependencies = [
   "es.suppressed-error.constructor",
+  "es.object.to-string",
   ...ErrorDependencies,
 ];
 
@@ -234,7 +235,6 @@ const DataViewDependencies = ["es.data-view", ...ArrayBufferDependencies];
 export const BuiltIns: ObjectMap<CoreJSPolyfillDescriptor> = {
   AsyncDisposableStack: define("async-disposable-stack/index", [
     "es.async-disposable-stack.constructor",
-    "es.object.to-string",
     "es.async-iterator.async-dispose",
     "es.iterator.dispose",
     ...PromiseDependencies,
@@ -253,7 +253,6 @@ export const BuiltIns: ObjectMap<CoreJSPolyfillDescriptor> = {
   DOMException: define("dom-exception/index", DOMExceptionDependencies),
   DisposableStack: define("disposable-stack/index", [
     "es.disposable-stack.constructor",
-    "es.object.to-string",
     "es.iterator.dispose",
     ...SuppressedErrorDependencies,
   ]),
@@ -362,7 +361,10 @@ export const StaticProperties: ObjectMap2<CoreJSPolyfillDescriptor> = {
   },
 
   ArrayBuffer: {
-    isView: define(null, ["es.array-buffer.is-view"]),
+    isView: define(null, [
+      "es.array-buffer.is-view",
+      "es.array-buffer.constructor",
+    ]),
   },
 
   BigInt: {
@@ -377,10 +379,7 @@ export const StaticProperties: ObjectMap2<CoreJSPolyfillDescriptor> = {
   },
 
   Error: {
-    isError: define("error/is-error", [
-      "es.error.is-error",
-      "es.object.create",
-    ]),
+    isError: define("error/is-error", ["es.error.is-error"]),
   },
 
   Function: {
@@ -424,11 +423,15 @@ export const StaticProperties: ObjectMap2<CoreJSPolyfillDescriptor> = {
     parse: define("json/parse", ["es.json.parse", "es.object.keys"]),
     rawJSON: define("json/raw-json", [
       "es.json.raw-json",
+      "es.json.parse",
+      "es.json.stringify",
       "es.object.create",
       "es.object.freeze",
+      "es.object.keys",
     ]),
     stringify: define("json/stringify", [
       "es.json.stringify",
+      "es.date.to-iso-string",
       "es.date.to-json",
     ]),
   },
@@ -534,6 +537,7 @@ export const StaticProperties: ObjectMap2<CoreJSPolyfillDescriptor> = {
     groupBy: define("object/group-by", [
       "es.object.group-by",
       "es.object.create",
+      ...CommonIterators,
     ]),
     hasOwn: define("object/has-own", ["es.object.has-own"]),
     is: define("object/is", ["es.object.is"]),
@@ -678,6 +682,7 @@ export const StaticProperties: ObjectMap2<CoreJSPolyfillDescriptor> = {
     isConcatSpreadable: define("symbol/is-concat-spreadable", [
       "es.symbol.is-concat-spreadable",
       "es.array.concat",
+      "es.array.species",
     ]),
     isRegistered: define("symbol/is-registered", [
       "esnext.symbol.is-registered",
@@ -825,7 +830,12 @@ export const InstanceProperties = {
   clamp: define("instance/clamp", ["esnext.number.clamp"]),
   codePointAt: define("instance/code-point-at", ["es.string.code-point-at"]),
   codePoints: define("instance/code-points", ["esnext.string.code-points"]),
-  concat: define("instance/concat", ["es.array.concat"], undefined, ["String"]),
+  concat: define(
+    "instance/concat",
+    ["es.array.concat", "es.array.species"],
+    undefined,
+    ["String"],
+  ),
   copyWithin: define("instance/copy-within", ["es.array.copy-within"]),
   demethodize: define("instance/demethodize", ["esnext.function.demethodize"]),
   description: define(null, ["es.symbol", "es.symbol.description"]),
@@ -853,6 +863,7 @@ export const InstanceProperties = {
   fill: define("instance/fill", ["es.array.fill"]),
   filter: define("instance/filter", [
     "es.array.filter",
+    "es.array.species",
     "es.iterator.filter",
     ...IteratorDependencies,
     // "esnext.async-iterator.filter",
@@ -876,12 +887,17 @@ export const InstanceProperties = {
   flags: define("instance/flags", ["es.regexp.flags"]),
   flatMap: define("instance/flat-map", [
     "es.array.flat-map",
+    "es.array.species",
     "es.array.unscopables.flat-map",
     "es.iterator.flat-map",
     ...IteratorDependencies,
     // "esnext.async-iterator.flat-map",
   ]),
-  flat: define("instance/flat", ["es.array.flat", "es.array.unscopables.flat"]),
+  flat: define("instance/flat", [
+    "es.array.flat",
+    "es.array.species",
+    "es.array.unscopables.flat",
+  ]),
   getFloat16: define(null, [
     "es.data-view.get-float16",
     ...DataViewDependencies,
@@ -939,6 +955,7 @@ export const InstanceProperties = {
   link: define(null, ["es.string.link"]),
   map: define("instance/map", [
     "es.array.map",
+    "es.array.species",
     "es.iterator.map",
     ...IteratorDependencies,
     // "esnext.async-iterator.map",
@@ -977,7 +994,7 @@ export const InstanceProperties = {
     ...DataViewDependencies,
   ]),
   setYear: define(null, ["es.date.set-year"]),
-  slice: define("instance/slice", ["es.array.slice"]),
+  slice: define("instance/slice", ["es.array.slice", "es.array.species"]),
   sliding: define(null, ["esnext.iterator.sliding", ...IteratorDependencies]),
   small: define(null, ["es.string.small"]),
   some: define("instance/some", [
@@ -987,7 +1004,7 @@ export const InstanceProperties = {
     // "esnext.async-iterator.some",
   ]),
   sort: define("instance/sort", ["es.array.sort"]),
-  splice: define("instance/splice", ["es.array.splice"]),
+  splice: define("instance/splice", ["es.array.splice", "es.array.species"]),
   split: define(null, ["es.string.split", "es.regexp.exec"]),
   startsWith: define("instance/starts-with", ["es.string.starts-with"]),
   sticky: define(null, ["es.regexp.sticky"]),
@@ -1018,7 +1035,7 @@ export const InstanceProperties = {
   toFixed: define(null, ["es.number.to-fixed"]),
   toGMTString: define(null, ["es.date.to-gmt-string"]),
   toISOString: define(null, ["es.date.to-iso-string"]),
-  toJSON: define(null, ["es.date.to-json"]),
+  toJSON: define(null, ["es.date.to-json", "es.date.to-iso-string"]),
   toPrecision: define(null, ["es.number.to-precision"]),
   toReversed: define("instance/to-reversed", ["es.array.to-reversed"]),
   toSorted: define("instance/to-sorted", [

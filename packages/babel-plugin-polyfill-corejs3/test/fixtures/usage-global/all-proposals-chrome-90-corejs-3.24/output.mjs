@@ -53,6 +53,8 @@ import "core-js/modules/esnext.symbol.matcher.js";
 import "core-js/modules/esnext.symbol.metadata.js";
 import "core-js/modules/web.dom-exception.stack.js";
 import "core-js/modules/web.structured-clone.js";
+import "core-js/modules/web.url.js";
+import "core-js/modules/web.url-search-params.js";
 [].findLast(fn);
 [].findLastIndex(fn);
 [].asIndexedPairs();

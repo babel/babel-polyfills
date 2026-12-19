@@ -1,6 +1,11 @@
 import "core-js/modules/es.array.push.js";
+import "core-js/modules/es.array.splice.js";
 import "core-js/modules/es.json.stringify.js";
+import "core-js/modules/es.object.freeze.js";
+import "core-js/modules/es.object.from-entries.js";
+import "core-js/modules/es.object.is-frozen.js";
 import "core-js/modules/es.regexp.flags.js";
+import "core-js/modules/es.typed-array.set.js";
 import "core-js/modules/esnext.suppressed-error.constructor.js";
 import "core-js/modules/esnext.array.from-async.js";
 import "core-js/modules/esnext.array.group.js";
@@ -63,3 +68,5 @@ import "core-js/modules/esnext.typed-array.with.js";
 import "core-js/modules/web.dom-exception.stack.js";
 import "core-js/modules/web.immediate.js";
 import "core-js/modules/web.structured-clone.js";
+import "core-js/modules/web.url.js";
+import "core-js/modules/web.url-search-params.js";

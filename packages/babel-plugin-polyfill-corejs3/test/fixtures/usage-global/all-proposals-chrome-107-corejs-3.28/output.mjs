@@ -1,5 +1,8 @@
 import "core-js/modules/es.array.push.js";
 import "core-js/modules/es.array.with.js";
+import "core-js/modules/es.json.stringify.js";
+import "core-js/modules/es.object.freeze.js";
+import "core-js/modules/es.typed-array.set.js";
 import "core-js/modules/es.typed-array.to-reversed.js";
 import "core-js/modules/es.typed-array.to-sorted.js";
 import "core-js/modules/es.typed-array.with.js";
@@ -100,6 +103,8 @@ import "core-js/modules/esnext.typed-array.to-spliced.js";
 import "core-js/modules/esnext.typed-array.unique-by.js";
 import "core-js/modules/web.dom-exception.stack.js";
 import "core-js/modules/web.structured-clone.js";
+import "core-js/modules/web.url.js";
+import "core-js/modules/web.url-search-params.js";
 [].findLast(fn);
 [].findLastIndex(fn);
 [].asIndexedPairs();
